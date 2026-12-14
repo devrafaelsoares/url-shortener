@@ -1,7 +1,7 @@
 // Gerado por docs/brand/build.py: não edite à mão.
 export const BRAND_NAME = "Atalho";
 export const BRAND_TAGLINE = "Encurtador de URLs com verifica\u00e7\u00e3o de seguran\u00e7a";
-export const BRAND_DESCRIPTION = "API de encurtamento de URLs que verifica phishing e malware antes de criar o link e serve o redirecionamento a partir de cache.";
+export const BRAND_DESCRIPTION = "API de encurtamento de URLs que bloqueia destinos de uma lista de risco antes de criar o link e serve o redirecionamento a partir de cache.";
 export const BRAND_PRIMARY = "#1F6E46";
 export const SYMBOL_PATH = "M0 0H10V10H0Z M14 0H21.03L14 7.03Z M24 2.97V10H16.97Z M0 14H7.03L0 21.03Z M10 16.97V24H2.97Z M14 14H24V24H14Z";
 /** Logo horizontal negativo (para fundo Asfalto), texto em curvas. */

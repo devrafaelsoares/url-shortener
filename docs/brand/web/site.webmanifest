@@ -1,7 +1,7 @@
 {
   "name": "Atalho",
   "short_name": "Atalho",
-  "description": "API de encurtamento de URLs que verifica phishing e malware antes de criar o link e serve o redirecionamento a partir de cache.",
+  "description": "API de encurtamento de URLs que bloqueia destinos de uma lista de risco antes de criar o link e serve o redirecionamento a partir de cache.",
   "icons": [
     {
       "src": "icon-192.png",

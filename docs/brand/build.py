@@ -16,7 +16,7 @@ BRAND = {
     "name": "Atalho",
     "word": "atalho",
     "tagline": "Encurtador de URLs com verificação de segurança",
-    "descricao": "API de encurtamento de URLs que verifica phishing e malware antes de criar o link e serve o redirecionamento a partir de cache.",
+    "descricao": "API de encurtamento de URLs que bloqueia destinos de uma lista de risco antes de criar o link e serve o redirecionamento a partir de cache.",
     "repo": "github.com/devrafaelsoares/url-shortener",
     # Quatro quadras e a trilha diagonal aberta no gramado pelo caminho mais curto.
     "symbol": ("M0 0H10V10H0Z M14 0H21.03L14 7.03Z M24 2.97V10H16.97Z "
@@ -231,6 +231,36 @@ def build_og(tag, url):
     png(p, f'{OUT["social"]}/og-image.png')
 
 
+def mix(a, b, t):
+    """Mistura duas cores hex: t=0 devolve a, t=1 devolve b."""
+    ca = [int(a[i:i + 2], 16) for i in (1, 3, 5)]
+    cb = [int(b[i:i + 2], 16) for i in (1, 3, 5)]
+    return "#" + "".join(f"{round(x + (y - x) * t):02X}" for x, y in zip(ca, cb))
+
+
+def build_portfolio(tag):
+    """Card (1024×571) e capa (1200×630) do portfolio, com fundo na cor primária."""
+    W, H = 1024, 571
+    lw, lh, lbody = horizontal(PAPER, PAPER)
+    k = 500 / lw
+    logo = f'<g transform="translate({(W - lw * k) / 2:g} {(H - lh * k) / 2:g}) scale({k:g})">{lbody}</g>'
+    p = write(f'{OUT["social"]}/portfolio-card.svg',
+              svg(W, H, f'<title>{BRAND["name"]}</title>{logo}', bg=PRI))
+    png(p, p[:-4] + ".png")
+
+    W, H = 1200, 630
+    M, P = 120, 120 * BRAND.get("wall_pitch", 1)
+    wall = "".join(symbol(900 + c * P, -30 + r * P, M, mix(PRI, PAPER, 0.14)) for r in range(6) for c in range(3))
+    clipdef = f'<defs><clipPath id="c"><rect x="900" width="300" height="{H}"/></clipPath></defs>'
+    k = 2.0
+    logo = f'<g transform="translate(88 210) scale({k:g})">{lbody}</g>'
+    ts = min(0.40, 740 / tag["w"])
+    tl = glyphs(tag, 88, 210 + lh * k + 80, ts, mix(PAPER, PRI, 0.18))
+    body = f'<title>{BRAND["name"]}: capa do projeto</title>{clipdef}<g clip-path="url(#c)">{wall}</g>{logo}{tl}'
+    p = write(f'{OUT["social"]}/portfolio-capa.svg', svg(W, H, body, bg=PRI))
+    png(p, p[:-4] + ".png")
+
+
 def build_tokens(rows):
     s = BRAND["slug"]
     lines = [f"/* Tokens da marca {BRAND['name']}. Gerado por docs/brand/build.py: não edite à mão. */",
@@ -344,6 +374,7 @@ if __name__ == "__main__":
     build_web()
     build_readme(TAG)
     build_og(TAG, URL)
+    build_portfolio(TAG)
     build_tokens(rows)
     build_preview()
     build_extra()

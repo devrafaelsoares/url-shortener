@@ -17,7 +17,7 @@
 </h1>
 
 <p align="center">
-  <strong>API de encurtamento de URLs que verifica phishing e malware antes de criar o link e serve o redirecionamento a partir de cache.</strong>
+  <strong>API de encurtamento de URLs que bloqueia destinos de uma lista de risco antes de criar o link e serve o redirecionamento a partir de cache.</strong>
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@
 
 ## 💡 Sobre o Projeto
 
-O **Atalho** é uma API de encurtamento de URLs em **Node.js (Fastify) e TypeScript**. Antes de criar um link, verifica o destino contra listas de phishing e malware; depois, serve o redirecionamento a partir de cache no Redis.
+O **Atalho** é uma API de encurtamento de URLs em **Node.js (Fastify) e TypeScript**. Antes de criar um link, confere o destino contra uma lista de bloqueio (esquemas de script, executáveis e domínios listados); depois, serve o redirecionamento a partir de cache no Redis.
 
 A base segue **Clean Architecture (hexagonal)**: regras de negócio, persistência (Sequelize) e camada HTTP ficam desacopladas. Os códigos curtos são gerados com `crypto.randomBytes` e convertidos para Base62, e o redirecionamento usa **cache-aside** no Redis para não consultar o banco a cada clique.
 
