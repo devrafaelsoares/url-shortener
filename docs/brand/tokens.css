@@ -1,0 +1,39 @@
+/* Tokens da marca Atalho. Gerado por docs/brand/build.py: não edite à mão. */
+/* Contraste medido (texto sobre fundo):
+   asfalto sobre caiado: 15.98:1
+   concreto sobre caiado: 5.67:1
+   capim sobre caiado: 5.64:1
+   caiado sobre capim: 5.64:1
+   urucum sobre caiado: 5.18:1
+   caiado sobre asfalto: 15.98:1
+   broto sobre asfalto: 9.10:1
+   asfalto sobre broto: 9.10:1
+*/
+:root {
+  --atalho-asfalto: #17191C; /* Asfalto: Texto principal e fundo escuro */
+  --atalho-concreto: #5B616A; /* Concreto: Texto secundário, legendas, fios */
+  --atalho-caiado: #F4F4F1; /* Caiado: Fundo claro e texto sobre escuro */
+  --atalho-capim: #1F6E46; /* Capim: Cor primária: símbolo, links, ação principal */
+  --atalho-broto: #7ACB9C; /* Broto: Primária no tema escuro: símbolo e links sobre Asfalto */
+  --atalho-urucum: #B3410E; /* Urucum: Link recusado e erros, só sobre fundo claro */
+  --atalho-fonte: "IBM Plex Sans", system-ui, sans-serif;
+  --atalho-fonte-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --atalho-raio: 2px;
+  --atalho-sai: cubic-bezier(.23, 1, .32, 1);
+  --atalho-rapido: 160ms;
+
+  --atalho-fundo: var(--atalho-caiado);
+  --atalho-texto: var(--atalho-asfalto);
+  --atalho-texto-2: var(--atalho-concreto);
+  --atalho-primaria: var(--atalho-capim);
+  --atalho-sobre-primaria: var(--atalho-caiado);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --atalho-fundo: var(--atalho-asfalto);
+    --atalho-texto: var(--atalho-caiado);
+    --atalho-texto-2: #A9AEB6;
+    --atalho-primaria: var(--atalho-broto);
+    --atalho-sobre-primaria: var(--atalho-asfalto);
+  }
+}
