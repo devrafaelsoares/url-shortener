@@ -14,7 +14,7 @@ export const errorHandler = (
             moment: new Date(),
             data: {
                 errors: error.validation.map(err => ({
-                    path: err.params?.issue?.path?.join('.') || err.instancePath || "unknown",
+                    path: err.instancePath.replace(/^\//, "").replace(/\//g, ".") || "unknown",
                     message: err.message,
                 })),
             },
@@ -27,8 +27,8 @@ export const errorHandler = (
             success: false,
             moment: new Date(),
             data: {
-                errors: error.errors.map(({ path, message }) => ({
-                    path: path[0],
+                errors: error.issues.map(({ path, message }) => ({
+                    path: String(path[0]),
                     message,
                 })),
             },

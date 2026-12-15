@@ -21,7 +21,7 @@ export const UrlResponseBodySchema = z.object({
 
 export const UrlCreateRequestBodySchema = z.object({
     original_url: z
-        .string({ required_error: "É necessário informar o a url a se encurtada" })
+        .string({ error: "É necessário informar o a url a se encurtada" })
         .min(1, "É necessário informar o a url a se encurtada")
         .url({ message: "URL informada é inválida" })
         .describe("URL original a ser encurtada."),
