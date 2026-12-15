@@ -48,7 +48,7 @@
         "pg-hstore": "^2.3.4",
         "pino-pretty": "^11.3.0",
         "reflect-metadata": "^0.2.2",
-        "sequelize": "^6.37.6",
+        "sequelize": "^6.37.8",
         "swagger-themes": "^1.4.3",
         "uuid": "^11.1.0",
         "yarn": "^1.22.22",

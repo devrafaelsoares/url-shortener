@@ -90,8 +90,8 @@ importers:
         specifier: ^0.2.2
         version: 0.2.2
       sequelize:
-        specifier: ^6.37.6
-        version: 6.37.6(mysql2@3.13.0)(pg-hstore@2.3.4)(pg@8.13.3)(supports-color@5.5.0)
+        specifier: ^6.37.8
+        version: 6.37.8(mysql2@3.13.0)(pg-hstore@2.3.4)(pg@8.13.3)(supports-color@5.5.0)
       swagger-themes:
         specifier: ^1.4.3
         version: 1.4.3
@@ -134,7 +134,7 @@ importers:
         version: 3.1.9
       sequelize-typescript:
         specifier: ^2.1.6
-        version: 2.1.6(@types/node@22.13.10)(@types/validator@13.12.2)(reflect-metadata@0.2.2)(sequelize@6.37.6(mysql2@3.13.0)(pg-hstore@2.3.4)(pg@8.13.3)(supports-color@5.5.0))
+        version: 2.1.6(@types/node@22.13.10)(@types/validator@13.12.2)(reflect-metadata@0.2.2)(sequelize@6.37.8(mysql2@3.13.0)(pg-hstore@2.3.4)(pg@8.13.3)(supports-color@5.5.0))
       supertest:
         specifier: ^7.0.0
         version: 7.0.0(supports-color@5.5.0)
@@ -1107,6 +1107,7 @@ packages:
 
   dottie@2.0.6:
     resolution: {integrity: sha512-iGCHkfUc5kFekGiqhe8B/mdaurD+lakO9txNnTvKtA6PISrw86LgqHvRzWYPyoE2Ph5aMIrCw9/uko6XHTKCwA==}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
@@ -1430,7 +1431,6 @@ packages:
 
   inflection@1.13.4:
     resolution: {integrity: sha512-6I/HUDeYFfuNCVS3td055BaXBwKYuzw7K3ExVMStBowKo9oOAMJIXIHvdyR3iboTCp1b+1i5DSkIZTcwIktuDw==}
-    engines: {'0': node >= 0.4.0}
 
   inflight@1.0.6:
     resolution: {integrity: sha512-k92I/b08q4wvFscXCLvqfsHCrjrF7yiXsQuIVvVE7N82W3+aqpzuUdBbfhWcy/FZR3/4IgflMgKLOsvPDrGCJA==}
@@ -2229,8 +2229,8 @@ packages:
       reflect-metadata: '*'
       sequelize: '>=6.20.1'
 
-  sequelize@6.37.6:
-    resolution: {integrity: sha512-4Slqjqpktofs7AVqWviFOInzP9w8ZRQDhF+DnRtm4WKIdIATpyzGgedyseP3xbgpBxapvfQcJv6CeIdZe4ZL2A==}
+  sequelize@6.37.8:
+    resolution: {integrity: sha512-HJ0IQFqcTsTiqbEgiuioYFMSD00TP6Cz7zoTti+zVVBwVe9fEhev9cH6WnM3XU31+ABS356durAb99ZuOthnKw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       ibm_db: '*'
@@ -2535,6 +2535,7 @@ packages:
 
   uuid@8.3.2:
     resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   v8-compile-cache-lib@3.0.1:
@@ -4976,15 +4977,15 @@ snapshots:
 
   sequelize-pool@7.1.0: {}
 
-  sequelize-typescript@2.1.6(@types/node@22.13.10)(@types/validator@13.12.2)(reflect-metadata@0.2.2)(sequelize@6.37.6(mysql2@3.13.0)(pg-hstore@2.3.4)(pg@8.13.3)(supports-color@5.5.0)):
+  sequelize-typescript@2.1.6(@types/node@22.13.10)(@types/validator@13.12.2)(reflect-metadata@0.2.2)(sequelize@6.37.8(mysql2@3.13.0)(pg-hstore@2.3.4)(pg@8.13.3)(supports-color@5.5.0)):
     dependencies:
       '@types/node': 22.13.10
       '@types/validator': 13.12.2
       glob: 7.2.0
       reflect-metadata: 0.2.2
-      sequelize: 6.37.6(mysql2@3.13.0)(pg-hstore@2.3.4)(pg@8.13.3)(supports-color@5.5.0)
+      sequelize: 6.37.8(mysql2@3.13.0)(pg-hstore@2.3.4)(pg@8.13.3)(supports-color@5.5.0)
 
-  sequelize@6.37.6(mysql2@3.13.0)(pg-hstore@2.3.4)(pg@8.13.3)(supports-color@5.5.0):
+  sequelize@6.37.8(mysql2@3.13.0)(pg-hstore@2.3.4)(pg@8.13.3)(supports-color@5.5.0):
     dependencies:
       '@types/debug': 4.1.12
       '@types/validator': 13.12.2
