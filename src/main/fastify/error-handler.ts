@@ -3,9 +3,7 @@ import type { FastifyError, FastifyInstance, FastifyReply, FastifyRequest } from
 import { ZodError } from "zod";
 import { hasZodFastifySchemaValidationErrors } from "fastify-type-provider-zod";
 
-type FastifyErrorHandler = FastifyInstance["errorHandler"];
-
-export const errorHandler: FastifyErrorHandler = (
+export const errorHandler = (
     error: FastifyError,
     request: FastifyRequest,
     reply: FastifyReply
