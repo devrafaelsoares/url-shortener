@@ -55,7 +55,7 @@
         "zod": "^3.24.2"
     },
     "devDependencies": {
-        "@faker-js/faker": "^9.6.0",
+        "@faker-js/faker": "^10.5.0",
         "@types/jest": "^29.5.14",
         "@types/jsonwebtoken": "^9.0.9",
         "@types/module-alias": "^2.0.4",
